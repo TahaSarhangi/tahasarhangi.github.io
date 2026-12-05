@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tahasarhangi.github.io/sitemap-index.xml

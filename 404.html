@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang="en" dir="ltr"> <head><meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1"> <title>Page not found — Taha Sarhangi</title> <meta name="description" content="The requested page could not be found."> <link rel="canonical" href="https://tahasarhangi.github.io/404/"> <link rel="icon" type="image/svg+xml" href="/favicon.svg"> <link rel="apple-touch-icon" href="/apple-touch-icon.png"> <link rel="manifest" href="/site.webmanifest">  <meta name="theme-color" content="#fafdff" media="(prefers-color-scheme: light)"> <meta name="theme-color" content="#0a0f16" media="(prefers-color-scheme: dark)"> <meta name="robots" content="noindex, nofollow">   <meta property="og:type" content="website"> <meta property="og:site_name" content="Taha Sarhangi"> <meta property="og:title" content="Page not found — Taha Sarhangi"> <meta property="og:description" content="The requested page could not be found."> <meta property="og:url" content="https://tahasarhangi.github.io/404/"> <meta property="og:locale" content="en_US"> <meta property="og:locale:alternate" content="fa_IR">  <meta name="twitter:card" content="summary"> <meta name="twitter:title" content="Page not found — Taha Sarhangi"> <meta name="twitter:description" content="The requested page could not be found.">     <script>
+  (function () {
+    try {
+      var stored = localStorage.getItem("theme");
+      if (stored === "dark" || stored === "light") {
+        document.documentElement.dataset.theme = stored;
+      } else if (window.matchMedia("(prefers-color-scheme: dark)").matches) {
+        document.documentElement.dataset.theme = "dark";
+      }
+    } catch (e) {
+      /* localStorage may be unavailable — keep the default theme. */
+    }
+  })();
+</script><link rel="stylesheet" href="/_astro/Button.BpLcp2hk.css"></head> <body class="flex min-h-screen flex-col"> <main id="main" class="flex flex-1 items-center"> <div class="relative mx-auto w-full max-w-5xl px-4 py-20 sm:px-6"> <div class="dot-grid pointer-events-none absolute inset-0 -z-10 opacity-50 [mask-image:radial-gradient(ellipse_at_center,black,transparent_70%)]" aria-hidden="true"></div>  <section id="nf-en" class="prose"> <p class="eyebrow">404</p> <h1>Page not found</h1> <p>The page you are looking for does not exist or has moved.</p> <p> <a href="/" class="inline-flex select-none items-center justify-center gap-2 rounded-full font-medium no-underline whitespace-nowrap transition-[background-color,border-color,color,box-shadow] duration-(--dur-base) ease-(--ease-out) focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-ring)] disabled:pointer-events-none disabled:opacity-50 bg-primary text-primary-foreground shadow-sm hover:bg-primary-strong h-9 px-4.5 text-[0.875rem]"> Go to the home page </a> </p> </section>  <section id="nf-fa" class="prose" hidden dir="rtl" lang="fa"> <p class="eyebrow">۴۰۴</p> <h1>صفحه پیدا نشد</h1> <p>صفحه‌ای که دنبال آن هستید وجود ندارد یا جابه‌جا شده است.</p> <p> <a href="/fa/" class="inline-flex select-none items-center justify-center gap-2 rounded-full font-medium no-underline whitespace-nowrap transition-[background-color,border-color,color,box-shadow] duration-(--dur-base) ease-(--ease-out) focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-ring)] disabled:pointer-events-none disabled:opacity-50 bg-primary text-primary-foreground shadow-sm hover:bg-primary-strong h-9 px-4.5 text-[0.875rem]"> رفتن به صفحهٔ اصلی </a> </p> </section> </div> </main> <script>
+      (function () {
+        try {
+          if (!location.pathname.startsWith("/fa")) return;
+          document.documentElement.lang = "fa";
+          document.documentElement.dir = "rtl";
+          document.getElementById("nf-en").hidden = true;
+          document.getElementById("nf-fa").hidden = false;
+        } catch (e) {
+          /* Keep the English version. */
+        }
+      })();
+    </script> </body> </html>
